@@ -39,7 +39,7 @@ portfolioForm.addEventListener("submit",async function(event) {
     portfolioAnswer.textContent = "";
     portfolioLoading.hidden = false;
     try{
-        const response = await fetch("http://127.0.0.1:8000/ask", {
+        const response = await fetch("https://portfolio-8n1g.onrender.com/ask", {
         method: "POST",
         headers: {
         "Content-Type": "application/json"
