@@ -238,7 +238,7 @@ header {
 }
 
 .about-text{
-    max-width: 70ch;
+    max-width: none;
     line-height: 1.6;
 }
 .project-link{
